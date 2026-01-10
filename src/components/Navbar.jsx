@@ -18,32 +18,33 @@ const Navbar = () => {
           className="
             flex items-center justify-between
             rounded-full px-6 py-3
-            bg-white/80
-            backdrop-blur-xl
+            bg-white/70 backdrop-blur-xl
             border border-black/10
             shadow-lg
           "
         >
-          {/* NAME */}
+          {/* LEFT: NAME */}
           <a
             href="#home"
-            className="font-semibold text-gray-900"
+            className="flex items-center gap-2 font-semibold text-gray-900"
           >
             Sakshi Ghanekar
+            <span className="text-[#E879F9] text-lg">✦</span>
           </a>
 
-          {/* RIGHT */}
+          {/* RIGHT SECTION */}
           <div className="flex items-center gap-4">
-            {/* LINKS */}
+            {/* DESKTOP LINKS */}
             <ul className="hidden md:flex items-center gap-8 font-medium text-gray-700">
               {navLinks.map((link) => (
                 <li key={link.name}>
                   <a
                     href={link.href}
                     className="
-                      relative transition hover:text-black
+                      relative transition
+                      hover:text-black
                       after:absolute after:-bottom-1 after:left-0
-                      after:h-[2px] after:w-0 after:bg-indigo-500
+                      after:h-[2px] after:w-0 after:bg-[#E879F9]
                       hover:after:w-full after:transition-all
                     "
                   >
@@ -53,7 +54,7 @@ const Navbar = () => {
               ))}
             </ul>
 
-            {/* RESUME */}
+            {/* DOWNLOAD RESUME */}
             <a
               href="/SakshiGhanekar-Resume-7.pdf"
               target="_blank"
@@ -61,14 +62,15 @@ const Navbar = () => {
               className="
                 hidden md:inline-block
                 px-5 py-2 rounded-full
-                bg-gradient-to-r from-indigo-500 to-purple-500
+                bg-gradient-to-r from-[#7c90ff] to-[#E879F9]
                 text-white font-semibold text-sm
+                hover:opacity-90 transition
               "
             >
               Download Resume
             </a>
 
-            {/* MOBILE MENU */}
+            {/* MOBILE MENU BUTTON */}
             <button
               onClick={() => setMenuOpen(!menuOpen)}
               className="md:hidden text-2xl text-gray-800"
@@ -108,7 +110,7 @@ const Navbar = () => {
                 className="
                   block text-center mt-4
                   px-5 py-2 rounded-full
-                  bg-gradient-to-r from-indigo-500 to-purple-500
+                  bg-gradient-to-r from-[#7c90ff] to-[#E879F9]
                   text-white font-semibold text-sm
                 "
               >
