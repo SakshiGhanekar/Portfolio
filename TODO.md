@@ -1,0 +1,5 @@
+- [x] Import MatrixCanvas in Landing.jsx
+- [x] Add MatrixCanvas as background in Landing.jsx
+- [x] Update layout to center transparent box with image
+- [x] Position big font text on left and right sides
+- [x] Remove current grid and gradient blobs from Landing.jsx
