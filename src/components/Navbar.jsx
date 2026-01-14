@@ -103,19 +103,17 @@ const Navbar = () => {
                 </li>
               ))}
 
-              <a
-                href="/SakshiGhanekar-Resume-7.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="
-                  block text-center mt-4
-                  px-5 py-2 rounded-full
-                  bg-gradient-to-r from-[#7c90ff] to-[#E879F9]
-                  text-white font-semibold text-sm
-                "
-              >
-                Download Resume
-              </a>
+            <a
+             href="/SakshiGhanekar-Resume-7.pdf"
+             target="_blank"
+             rel="noopener noreferrer"
+             className="
+             block text-center mt-4
+             px-5 py-2 rounded-full
+             bg-gradient-to-r from-[#7c90ff] to-[#E879F9]
+             text-white font-semibold text-sm">
+   Resume
+</a>
             </ul>
           </div>
         )}
