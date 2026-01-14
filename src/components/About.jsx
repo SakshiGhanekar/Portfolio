@@ -23,64 +23,62 @@ const About = () => {
 
         {/* ABOUT HEADING */}
 
-{/* PARAGRAPH 1 – EDUCATION */}
+        {/* PARAGRAPH 1 – ABOUT ME */}
 <motion.p
   initial={{ opacity: 0, y: 30 }}
   whileInView={{ opacity: 1, y: 0 }}
   transition={{ duration: 0.8, delay: 0.1 }}
   className="mt-6 text-xl md:text-2xl leading-relaxed text-gray-700 dark:text-gray-300 max-w-4xl"
 >
-  I completed my{" "}
+  I am a{" "}
   <span className="font-semibold text-indigo-600 dark:text-indigo-400">
-    10th standard in 2020
+    motivated and passionate fresher
   </span>{" "}
-  and{" "}
-  <span className="font-semibold text-indigo-600 dark:text-indigo-400">
-    12th in 2022
-  </span>{" "}
-  from a <span className="font-semibold">science background</span>. In 2022, I began my engineering journey at{" "}
-  <span className="font-semibold text-indigo-600 dark:text-indigo-400">
-    D. Y. Patil College of Engineering, Ambi, Pune
-  </span>, where I am currently pursuing{" "}
-  <span className="font-semibold">B.Tech in Information Technology</span>.
+  with a strong interest in building{" "}
+  <span className="font-semibold">
+    modern, user-friendly digital experiences
+  </span>.
+  I enjoy working on real-world projects, learning new technologies, and
+  continuously improving my development skills.
 </motion.p>
 
-{/* PARAGRAPH 2 – HOBBIES & INTEREST */}
+{/* PARAGRAPH 2 – SKILLS & MINDSET */}
 <motion.p
   initial={{ opacity: 0, y: 30 }}
   whileInView={{ opacity: 1, y: 0 }}
   transition={{ duration: 0.8, delay: 0.2 }}
   className="mt-6 text-xl md:text-2xl leading-relaxed text-gray-700 dark:text-gray-300 max-w-4xl"
 >
-  My hobbies include <span className="font-semibold">photo editing</span>,{" "}
-  <span className="font-semibold">video editing</span>, and{" "}
-  <span className="font-semibold">running</span>. Over time, I developed a strong interest in{" "}
+  I have a keen interest in{" "}
   <span className="font-semibold text-indigo-600 dark:text-indigo-400">
-    coding
-  </span>, where I enjoy{" "}
-  <span className="font-semibold">facing challenges</span> and{" "}
-  <span className="font-semibold">debugging problems smartly</span>.  
-  I genuinely enjoy learning new things and continuously upgrading my skills.
+    coding, problem-solving, and debugging
+  </span>,
+  and I enjoy facing challenges that help me grow as a developer.
+  I believe in writing{" "}
+  <span className="font-semibold">
+    clean, efficient, and scalable code
+  </span>{" "}
+  that delivers real value to users.
 </motion.p>
 
-{/* PARAGRAPH 3 – PROFESSIONAL SUMMARY */}
+{/* PARAGRAPH 3 – CREATIVITY & PROFESSIONAL APPROACH */}
 <motion.p
   initial={{ opacity: 0, y: 30 }}
   whileInView={{ opacity: 1, y: 0 }}
   transition={{ duration: 0.8, delay: 0.3 }}
   className="mt-6 text-xl md:text-2xl leading-relaxed text-gray-700 dark:text-gray-300 max-w-4xl"
 >
-  I am a{" "}
+  Along with development, I have creative interests such as{" "}
+  <span className="font-semibold">photo editing</span> and{" "}
+  <span className="font-semibold">video editing</span>, which help me build a
+  strong sense of design and user experience.
+  I am always eager to{" "}
   <span className="font-semibold text-indigo-600 dark:text-indigo-400">
-    dedicated and motivated fresher
+    learn, adapt, and contribute positively
   </span>{" "}
-  with a strong interest in building{" "}
-  <span className="font-semibold">
-    meaningful and user-friendly digital experiences
-  </span>. I believe in creating{" "}
-  <span className="font-semibold">clean, efficient solutions</span> that provide{" "}
-  <span className="font-semibold">real value</span> and a smooth user experience.
+  to a professional development environment.
 </motion.p>
+
 
 
       </div>

@@ -111,6 +111,52 @@ const Contact = () => {
                 Send Message
               </button>
             </form>
+
+            {/* ✅ SOCIAL ICONS (ADDED) */}
+            <div className="mt-8 flex justify-center gap-8">
+              {/* EMAIL */}
+              <a
+                href="mailto:sakshighanekardev@gmail.com"
+                aria-label="Email"
+                className="hover:scale-110 transition-transform"
+              >
+                <img
+                  src="/Emailemojis.png"
+                  alt="Email"
+                  className="w-8 h-8 object-contain"
+                />
+              </a>
+
+              {/* GITHUB */}
+              <a
+                href="https://github.com/SakshiGhanekar"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                className="hover:scale-110 transition-transform"
+              >
+                <img
+                  src="/GitHubemojis.png"
+                  alt="GitHub"
+                  className="w-8 h-8 object-contain"
+                />
+              </a>
+
+              {/* LINKEDIN */}
+              <a
+                href="https://www.linkedin.com/in/sakshighanekar/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="hover:scale-110 transition-transform"
+              >
+                <img
+                  src="/linkedinemoji.jpg"
+                  alt="LinkedIn"
+                  className="w-8 h-8 object-contain"
+                />
+              </a>
+            </div>
           </motion.div>
         </div>
       </section>
@@ -150,6 +196,7 @@ const Contact = () => {
 };
 
 export default Contact;
+
 
 
 

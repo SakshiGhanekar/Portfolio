@@ -54,9 +54,9 @@ const Navbar = () => {
               ))}
             </ul>
 
-            {/* DOWNLOAD RESUME */}
+            {/* DOWNLOAD RESUME (DESKTOP) */}
             <a
-              href="/SakshiGhanekar-Resume-7.pdf"
+              href="/Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="
@@ -67,7 +67,7 @@ const Navbar = () => {
                 hover:opacity-90 transition
               "
             >
-              Download Resume
+             Resume
             </a>
 
             {/* MOBILE MENU BUTTON */}
@@ -103,17 +103,20 @@ const Navbar = () => {
                 </li>
               ))}
 
-            <a
-             href="/SakshiGhanekar-Resume-7.pdf"
+             <a
+             href="/Resume.pdf"
              target="_blank"
-             rel="noopener noreferrer"
-             className="
+              rel="noopener noreferrer"
+               className="
              block text-center mt-4
-             px-5 py-2 rounded-full
+              px-5 py-2 rounded-full
              bg-gradient-to-r from-[#7c90ff] to-[#E879F9]
-             text-white font-semibold text-sm">
-   Resume
-</a>
+            text-white font-semibold text-sm
+            "
+            >
+            Download Resume
+           </a>
+
             </ul>
           </div>
         )}
@@ -123,3 +126,4 @@ const Navbar = () => {
 };
 
 export default Navbar;
+
